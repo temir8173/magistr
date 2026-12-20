@@ -15,8 +15,10 @@
 | Модуль | Тема | Ноутбук | Ветка |
 |---|---|---|---|
 | 0–1 | облачная видеокарта, изображение как числа, первый запуск YOLO, почему готовая модель не видит скот с дрона | [module-01-intro-yolo.ipynb](practice/notebooks/module-01-intro-yolo.ipynb) · [в Colab](https://colab.research.google.com/github/temir8173/magistr/blob/main/practice/notebooks/module-01-intro-yolo.ipynb) | `module-1` |
+| 2 | формат разметки YOLO, размеры животных, дубли и утечка данных, сборка общего датасета коров и овец | [module-02-dataset.ipynb](practice/notebooks/module-02-dataset.ipynb) · [в Colab](https://colab.research.google.com/github/temir8173/magistr/blob/main/practice/notebooks/module-02-dataset.ipynb) | `module-2` |
 
 Для модуля 0–1 понадобятся учебные снимки из [practice/data/samples/](practice/data/samples/).
+Модуль 2 скачивает данные сам, видеокарта для него не нужна.
 
 ---
 
