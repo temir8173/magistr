@@ -16,9 +16,11 @@
 |---|---|---|---|
 | 0–1 | облачная видеокарта, изображение как числа, первый запуск YOLO, почему готовая модель не видит скот с дрона | [module-01-intro-yolo.ipynb](practice/notebooks/module-01-intro-yolo.ipynb) · [в Colab](https://colab.research.google.com/github/temir8173/magistr/blob/main/practice/notebooks/module-01-intro-yolo.ipynb) | `module-1` |
 | 2 | формат разметки YOLO, размеры животных, дубли и утечка данных, сборка общего датасета коров и овец | [module-02-dataset.ipynb](practice/notebooks/module-02-dataset.ipynb) · [в Colab](https://colab.research.google.com/github/temir8173/magistr/blob/main/practice/notebooks/module-02-dataset.ipynb) | `module-2` |
+| 3 | свёртка и карты признаков, устройство YOLO (backbone, neck, head), модели n/s/m, дообучение против обучения с нуля, NMS | [module-03-yolo-inside.ipynb](practice/notebooks/module-03-yolo-inside.ipynb) · [в Colab](https://colab.research.google.com/github/temir8173/magistr/blob/main/practice/notebooks/module-03-yolo-inside.ipynb) | `module-3` |
 
 Для модуля 0–1 понадобятся учебные снимки из [practice/data/samples/](practice/data/samples/).
 Модуль 2 скачивает данные сам, видеокарта для него не нужна.
+Модулю 3 нужны видеокарта и датасет `magistr-livestock` из модуля 2 (*Add Input* → *Your Datasets*).
 
 ---
 
@@ -132,11 +134,12 @@ git checkout -b module-1
 1. https://www.kaggle.com → *Create* → **New Notebook**.
 2. *File* → **Import Notebook** → загрузить файл `.ipynb` из своей копии
    репозитория (`practice/notebooks/...`).
-3. Правая панель *Session options*: **Accelerator → GPU T4 x2** (или P100),
+3. Правая панель *Session options*: **Accelerator → GPU T4 x2**,
    **Internet → On**.
 4. Если модулю нужны файлы (например, учебные снимки) — правая панель *Input* →
    **Upload** → *New Dataset* → выбрать файлы. Подробности — в самом ноутбуке.
-5. Когда закончили: *File* → **Download notebook** → сохранить в своей ветке
+5. Когда закончили: откройте сохранённую версию (не редактор: там лежит черновик
+   без результатов) → ⋮ → **Download code** → сохранить в своей ветке
    отдельным файлом `practice/results/module-N/module-0N-executed.ipynb`
    (см. п. 2.3). Файлы результатов скачиваются из панели *Output*.
 6. Для долгого обучения (с модуля 4): *Save Version* → **Save & Run All (Commit)** —
